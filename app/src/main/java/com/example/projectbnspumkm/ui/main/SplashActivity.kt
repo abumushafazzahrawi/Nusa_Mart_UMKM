@@ -1,5 +1,6 @@
 package com.example.projectbnspumkm.ui.main
 
+import android.annotation.SuppressLint
 import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
@@ -11,6 +12,7 @@ import androidx.core.view.WindowInsetsCompat
 import com.example.projectbnspumkm.R
 import com.example.projectbnspumkm.databinding.ActivitySplashBinding
 
+@SuppressLint("CustomSplashScreen")
 class SplashActivity : AppCompatActivity() {
     private lateinit var binding: ActivitySplashBinding
     override fun onCreate(savedInstanceState: Bundle?) {

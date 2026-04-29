@@ -1,5 +1,6 @@
 package com.example.projectbnspumkm.ui.cart
 
+import android.annotation.SuppressLint
 import android.app.Dialog
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -31,6 +32,7 @@ class CartFragment : Fragment() {
         return binding.root
     }
 
+    @SuppressLint("SetTextI18n")
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
@@ -51,7 +53,7 @@ class CartFragment : Fragment() {
                 Toast.makeText(context, "Tidak ada cart item", Toast.LENGTH_SHORT).show()
             } else {
                 showDialogPembayaranBerhasil()
-                Toast.makeText(context, "Pembayaran berhasil)", Toast.LENGTH_LONG).show()
+                Toast.makeText(context, "Pembayaran berhasil", Toast.LENGTH_LONG).show()
             }
         }
     }
