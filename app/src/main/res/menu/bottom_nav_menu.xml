@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/catalogFragment"
+        android:icon="@drawable/ic_catalog"
+        android:title="Catalog" />
+    <item
+        android:id="@+id/cartFragment"
+        android:icon="@drawable/ic_bag"
+        android:title="Cart" />
+    <item
+        android:id="@+id/customerFragment"
+        android:icon="@drawable/ic_customer"
+        android:title="Customer" />
+</menu>

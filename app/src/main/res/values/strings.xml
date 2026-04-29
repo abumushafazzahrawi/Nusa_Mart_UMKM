@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Nusa Mart</string>
+    <string name="solusi_umkm">Solusi UMKM Indonesia</string>
+    <string name="login">Login</string>
+    <string name="hapus">Hapus</string>
+    <string name="nama">Nama</string>
+    <string name="email">Email</string>
+    <string name="no_telepon">No telepon</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="price">Price</string>
+    <string name="add_a_chart">Add a chart</string>
+    <string name="back">Back</string>
+    <string name="detail">Detail</string>
+    <string name="update">Update</string>
+    <string name="edit_catalog">Edit Produk</string>
+    <string name="add_catalog">Masukkan nama produk</string>
+    <string name="add_catalog_description">Masukkan deskripsi produk</string>
+    <string name="add_catalog_price">Masukkan harga produk</string>
+    <string name="buat_product">Buat Produk</string>
+    <string name="add_product">Tambah product</string>
+    <string name="pilih_gambar_galeri">Pilih Gambar dari Galeri</string>
+    <string name="edit_customer">Edit</string>
+    <string name="add_name_customer">Masukkan nama customer</string>
+    <string name="add_email_customer">Masukkan email customer</string>
+    <string name="add_phone_customer">Masukkan nomor telepon customer</string>
+    <string name="product_name">Product Name</string>
+    <string name="rp_10_000">Rp 10.000</string>"
+
+</resources>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.projectbnspumkm.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_catalogFragment"
+            app:destination="@id/catalogFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.example.projectbnspumkm.ui.catalog.CatalogFragment"
+        android:label="Catalog"
+        tools:layout="@layout/fragment_catalog" >
+        <action
+            android:id="@+id/action_catalogFragment_to_detailCatalogFragment"
+            app:destination="@id/detailCatalogFragment" />
+        <action
+            android:id="@+id/action_catalogFragment_to_createCatalogFragment"
+            app:destination="@id/createCatalogFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.projectbnspumkm.ui.cart.CartFragment"
+        android:label="Cart"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/customerFragment"
+        android:name="com.example.projectbnspumkm.ui.customer.CustomerFragment"
+        android:label="Customer Management"
+        tools:layout="@layout/fragment_customer" />
+    <fragment
+        android:id="@+id/detailCatalogFragment"
+        android:name="com.example.projectbnspumkm.ui.catalog.DetailCatalogFragment"
+        android:label="fragment_detail_catalog"
+        tools:layout="@layout/fragment_detail_catalog" >
+        <action
+            android:id="@+id/action_detailCatalogFragment_to_editCatalogFragment"
+            app:destination="@id/editCatalogFragment" />
+    </fragment>
+    <dialog
+        android:id="@+id/editCatalogFragment"
+        android:name="com.example.projectbnspumkm.ui.catalog.EditCatalogFragment"
+        android:label="fragment_edit_catalog"
+        tools:layout="@layout/fragment_edit_catalog" />
+    <fragment
+        android:id="@+id/createCatalogFragment"
+        android:name="com.example.projectbnspumkm.ui.catalog.CreateCatalogFragment"
+        android:label="fragment_create_catalog"
+        tools:layout="@layout/fragment_create_catalog" />
+</navigation>
